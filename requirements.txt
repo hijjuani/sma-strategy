@@ -1,0 +1,5 @@
+yfinance>=0.2.27
+pandas>=2.1.0
+numpy>=1.25.0
+matplotlib>=3.8.0
+seaborn>=0.12.2
