@@ -23,13 +23,12 @@ Sin embargo:
 ¿La estrategia realmente mejora el rendimiento ajustado por riesgo?
 ¿Cómo se compara contra simplemente mantener el activo (Buy & Hold)?
 
-Este proyecto responde esas preguntas mediante:
+Este proyecto responde estas preguntas mediante:
 
 Exploración sistemática de combinaciones de SMA
 Cálculo del Sharpe Ratio para cada combinación
 Visualización matricial (heatmap)
 Backtesting detallado de la mejor configuración
-
 🏗️ Estructura del Proyecto
 .
 ├── main.py
@@ -55,7 +54,7 @@ Para cada combinación:
 Genera señales (1 / -1)
 Calcula retorno de estrategia
 Calcula Sharpe Ratio anualizado
-Guarda resultados en DataFrame
+Guarda resultados en un DataFrame
 
 Devuelve:
 
@@ -66,7 +65,7 @@ Construye matriz SMA_short vs SMA_long
 Muestra Sharpe Ratio
 Resalta la mejor combinación
 
-Esto permite detectar visualmente zonas robustas vs. sobreajuste.
+Permite detectar visualmente zonas robustas vs. posibles áreas de sobreajuste.
 
 4️⃣ Backtesting
 run_strategy(ticker, sma_short, sma_long)
@@ -76,12 +75,14 @@ Incluye:
 Señales de compra/venta
 Retorno acumulado
 Comparación vs Buy & Hold
-Métricas:
+
+Métricas calculadas:
+
 Rendimiento total
 Volatilidad anualizada
 Sharpe Ratio
 
-También genera:
+Genera:
 
 Gráfico de precio + SMAs + señales
 Curva de crecimiento de $1 invertido
@@ -89,8 +90,7 @@ Curva de crecimiento de $1 invertido
 Retornos logarítmicos
 Sharpe Ratio anualizado
 Volatilidad anualizada
-Cumulative returns
-
+Retorno acumulado
 🚀 Cómo Ejecutarlo
 1️⃣ Clonar repositorio
 git clone https://github.com/hijjuani/sma-strategy.git
@@ -114,28 +114,37 @@ Actualmente el proyecto está configurado para:
 ticker = "MSFT"
 period = "3y"
 
-Pero puede modificarse fácilmente en main.py.
+Puede modificarse fácilmente en main.py.
 
 📌 Posibles Mejoras Futuras
 Agregar costos de transacción
 Incorporar Stop Loss / Take Profit
 Exportar resultados a CSV
-
+Implementar Walk-Forward Validation
+Agregar métricas como Sortino Ratio o Max Drawdown
 ⚠️ Disclaimer
 
 Este proyecto es únicamente con fines educativos.
 No constituye asesoramiento financiero.
 
+👤 Sobre Mí
 
+Ingeniero Industrial enfocado en finanzas cuantitativas y análisis de datos.
+
+Intereses actuales:
+
+Backtesting
+Optimización de estrategias
+Machine Learning aplicado a mercados financieros
+Modelos cuantitativos
 📫 Contacto
 LinkedIn: https://www.linkedin.com/in/juan-moyano-572043135/
 Email: kndjuani@hotmail.com
 GitHub: https://github.com/hijjuani
-
 🧩 Qué Demuestra Este Proyecto
 Programación estructurada en Python
 Manejo de datos financieros
 Pensamiento cuantitativo
 Optimización paramétrica
 Visualización analítica
-Evaluación de riesgo-retorno
+Evaluación riesgo-retorno
