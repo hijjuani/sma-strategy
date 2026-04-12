@@ -14,6 +14,10 @@ Incluye:
 -   Backtesting completo
 -   Métricas de rendimiento y riesgo
 
+![image alt](https://github.com/hijjuani/sma-strategy-dashboard/blob/937b41dcd01a32441665bd8b829a4be3cf80bb01/Example%20Heatmap.png)
+
+![image alt](https://github.com/hijjuani/sma-strategy-dashboard/blob/937b41dcd01a32441665bd8b829a4be3cf80bb01/Example%20Strategy.png)
+
 ------------------------------------------------------------------------
 
 ## Problema
